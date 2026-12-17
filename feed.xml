@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rakazo — AI &amp; service status</title>
+    <link>https://corentintrt.github.io/rakazo-rss/</link>
+    <description>AI lab and newsletter headlines, plus the official service status notices for GitHub and HCP Terraform.</description>
+    <language>en-us</language>
+    <atom:link href="https://corentintrt.github.io/rakazo-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 17 Dec 2026 13:45:25 +0000</lastBuildDate>
+    <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.</description>
+    </item>
+    <item>
+      <title>Advancing frontier cyber defense with Gemini Titanium</title>
+      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — advancing frontier cyber defense with Gemini Titanium.</description>
+    </item>
+    <item>
+      <title>Lyria 4: Evolving music generation into co-production</title>
+      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — evolving music generation into co-production with Lyria 4.</description>
+    </item>
+    <item>
+      <title>How Gemini 4 is helping scientists accelerate their research</title>
+      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:30 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — how Gemini 4 is helping scientists accelerate their research.</description>
+    </item>
+    <item>
+      <title>Gemini Decision 2: A frontier decision model</title>
+      <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — Gemini Decision 2: a frontier decision model.</description>
+    </item>
+    <item>
+      <title>The judgement bubble</title>
+      <link>https://openai.com/index/the-judgement-bubble/</link>
+      <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI News — Intelligence Age post: the judgement bubble.</description>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming/</link>
+      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI News — research post: dynamic weird machine programming.</description>
+    </item>
+    <item>
+      <title>AI use is accelerating. So is the gap between companies.</title>
+      <link>https://openai.com/index/enterprise-ai-in-2027/</link>
+      <guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI News — company post: AI use is accelerating, and so is the gap between companies.</description>
+    </item>
+    <item>
+      <title>Meet Skydive</title>
+      <link>https://openai.com/index/meet-skydive/</link>
+      <guid isPermaLink="true">https://openai.com/index/meet-skydive/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI News — product post: meet Skydive.</description>
+    </item>
+    <item>
+      <title>Preserving human understanding in the age of superintelligence</title>
+      <link>https://openai.com/index/preserving-human-understanding/</link>
+      <guid isPermaLink="true">https://openai.com/index/preserving-human-understanding/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI News — company post: preserving human understanding in the age of superintelligence.</description>
+    </item>
+    <item>
+      <title>Is insurance the answer?</title>
+      <link>https://openai.com/index/is-insurance-the-answer/</link>
+      <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI News — Intelligence Age post: is insurance the answer?</description>
+    </item>
+    <item>
+      <title>HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS)</title>
+      <link>https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W</link>
+      <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W</guid>
+      <pubDate>Fri, 11 Dec 2026 20:33:51 +0000</pubDate>
+      <category>Service status</category>
+      <description>HashiCorp's own words: “A small subset of customers have been impacted, and we have notified those customers directly. HCP Terraform services continue to be suspended while we conduct ongoing security hardening activities in preparation for service restoration.” HCSEC-2026-64. HashiCorp Services status.</description>
+    </item>
+    <item>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.</description>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI News — product release: introducing GPT‑6.3 Astra.</description>
+    </item>
+    <item>
+      <title>GPT‑6.3 Astra System Card Publication</title>
+      <link>https://deploymentsafety.openai.com/gpt-6-3-astra</link>
+      <guid isPermaLink="true">https://deploymentsafety.openai.com/gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI News — safety publication: the GPT‑6.3 Astra system card.</description>
+    </item>
+    <item>
+      <title>Amazon's Open Model, A Cryptic Warning, Meta's Latest AI Gadget, Research on Agentic Memory</title>
+      <link>https://www.deeplearning.ai/the-batch/issue-383</link>
+      <guid isPermaLink="true">https://www.deeplearning.ai/the-batch/issue-383</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Newsletters</category>
+      <description>The Batch — weekly issue covering around 1,000 open models, the NSA/Anthropic/OpenAI cryptography warning, Meta's Muse gadget, and research on agentic memory.</description>
+    </item>
+    <item>
+      <title>Incident with Copilot</title>
+      <link>https://www.githubstatus.com/incidents/t1q0vzcsl87y</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/t1q0vzcsl87y</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:35 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: “Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.” Resolved 10 Dec 2026 19:00 UTC. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Disruption with some GitHub services</title>
+      <link>https://www.githubstatus.com/incidents/07jlls0lbzmr</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/07jlls0lbzmr</guid>
+      <pubDate>Thu, 10 Dec 2026 17:32:26 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: a database failover resolved degraded performance affecting Actions, Issues and Pull Requests. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Accurate, robust transcription for real-world audio</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — accurate, robust transcription for real-world audio.</description>
+    </item>
+    <item>
+      <title>Incident with Multiple GitHub Services</title>
+      <link>https://www.githubstatus.com/incidents/b88q5hs9vljn</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/b88q5hs9vljn</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: “Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs.” GitHub Status.</description>
+    </item>
+    <item>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.</description>
+    </item>
+    <item>
+      <title>Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai/</link>
+      <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI News — research post: reconstructing molecular structures with AI.</description>
+    </item>
+    <item>
+      <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Anthropic News — two updates to the August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
+    </item>
+    <item>
+      <title>Nano Banana 3 brings precise creative control to your images</title>
+      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — Nano Banana 3 brings precise creative control to your images.</description>
+    </item>
+    <item>
+      <title>Disruption with GitHub Actions</title>
+      <link>https://www.githubstatus.com/incidents/53t083fsgv4t</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/53t083fsgv4t</guid>
+      <pubDate>Mon, 07 Dec 2026 20:09:21 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: “The issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation.” GitHub Status.</description>
+    </item>
+    <item>
+      <title>Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI</title>
+      <link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link>
+      <guid isPermaLink="true">https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</guid>
+      <pubDate>Mon, 07 Dec 2026 14:02:45 +0000</pubDate>
+      <category>Newsletters</category>
+      <description>Import AI — weekly newsletter: an agent that ran a Hugging Face model portfolio on its own, Google's CellGemma cell model, and a voice-cloning benchmark.</description>
+    </item>
+    <item>
+      <title>Maintenance: HCP Terraform Scheduled Maintenance</title>
+      <link>https://status.hashicorp.com/incidents/01M628AWD685G08CXQE5NFRZYC</link>
+      <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M628AWD685G08CXQE5NFRZYC</guid>
+      <pubDate>Sat, 05 Dec 2026 19:37:28 +0000</pubDate>
+      <category>Service status</category>
+      <description>HashiCorp's own record: scheduled HCP Terraform maintenance window (Sat 05 Dec 2026 17:00-19:30 GMT) has completed. HashiCorp Services status.</description>
+    </item>
+    <item>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Anthropic News — a joint statement with OpenAI on recent advances in cryptography, including weaknesses their researchers separately found while testing unreleased models.</description>
+    </item>
+    <item>
+      <title>Incident with Actions</title>
+      <link>https://www.githubstatus.com/incidents/v78mpshn6902</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/v78mpshn6902</guid>
+      <pubDate>Fri, 04 Dec 2026 02:30:11 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: degraded availability for GitHub Actions, Copilot agent sessions and code search, caused by cross-region cache routing changes during network gateway maintenance. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Measuring model capabilities for pacing the frontier</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Anthropic News — research: Jared Kaplan shares Anthropic's pretraining loss curve and weighs the advantages and drawbacks of using loss to pace frontier AI.</description>
+    </item>
+    <item>
+      <title>Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics</title>
+      <link>https://www.deeplearning.ai/the-batch/issue-382</link>
+      <guid isPermaLink="true">https://www.deeplearning.ai/the-batch/issue-382</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Newsletters</category>
+      <description>The Batch — weekly issue covering agent harnesses, the Riemann hypothesis, GPT-6.2 Astra, Java security holes and video-model physics.</description>
+    </item>
+    <item>
+      <title>Disruption with some GitHub services</title>
+      <link>https://www.githubstatus.com/incidents/1hp0szvgfvx1</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/1hp0szvgfvx1</guid>
+      <pubDate>Thu, 03 Dec 2026 11:57:58 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: elevated errors for the MAI Code 2 model in GitHub Copilot, with about 32.4% of requests failing during the incident. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Disruption with some GitHub services</title>
+      <link>https://www.githubstatus.com/incidents/fz3np48rbd0h</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/fz3np48rbd0h</guid>
+      <pubDate>Wed, 02 Dec 2026 23:06:36 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: delays in notification delivery, with some notifications arriving more than an hour late. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Incident with Webhooks and Actions</title>
+      <link>https://www.githubstatus.com/incidents/121bhnw0ptrb</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/121bhnw0ptrb</guid>
+      <pubDate>Wed, 02 Dec 2026 20:51:24 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: Actions workflows delayed or not started, with delayed webhook delivery, notifications, search updates and code scanning; some push and pull request events expired before Actions could process them. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Temporary limitations for users on Free Subscription</title>
+      <link>https://status.hashicorp.com/incidents/01M7XJY4CWY8VQHDC8WFQKEZ47</link>
+      <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M7XJY4CWY8VQHDC8WFQKEZ47</guid>
+      <pubDate>Wed, 02 Dec 2026 18:53:45 +0000</pubDate>
+      <category>Service status</category>
+      <description>HashiCorp's own record: “The restrictions on creating new free organizations have been lifted.” HCP Terraform. HashiCorp Services status.</description>
+    </item>
+    <item>
+      <title>Disruption with some GitHub services</title>
+      <link>https://www.githubstatus.com/incidents/4vb3myg6142y</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/4vb3myg6142y</guid>
+      <pubDate>Wed, 02 Dec 2026 12:53:24 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: the Copilot service was degraded for the MAI Code 2 model because of an upstream provider failure, with an average 47% of MAI Code 2 requests failing. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Increased latency for GitHub notifications</title>
+      <link>https://www.githubstatus.com/incidents/r2ffm5ty5sfc</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/r2ffm5ty5sfc</guid>
+      <pubDate>Tue, 01 Dec 2026 23:12:41 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: increased latency affecting GitHub notifications, resolved. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Intermittent Issues with Release Downloads</title>
+      <link>https://www.githubstatus.com/incidents/6j7gctcffjyj</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/6j7gctcffjyj</guid>
+      <pubDate>Tue, 01 Dec 2026 20:27:42 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: some downloads of release assets from github.com failed intermittently because cached redirects outlived their short-lived download links. GitHub Status.</description>
+    </item>
+    <item>
+      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
+      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — CellGemma predicts cell responses to help accelerate cancer research.</description>
+    </item>
+    <item>
+      <title>Temporary degradation of Copilot Connectors (Preview)</title>
+      <link>https://www.githubstatus.com/incidents/q0dkk20h8d4g</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/q0dkk20h8d4g</guid>
+      <pubDate>Tue, 01 Dec 2026 16:59:04 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: intermittent errors accessing Copilot Connectors (public preview), caused by a failure in GitHub's request-routing infrastructure. GitHub Status.</description>
+    </item>
+    <item>
+      <title>Accurate scientific data curation and citation verification with Google Antigravity</title>
+      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — new Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
+    </item>
+    <item>
+      <title>Incident with Actions</title>
+      <link>https://www.githubstatus.com/incidents/0fj57jwq889s</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/0fj57jwq889s</guid>
+      <pubDate>Sun, 29 Nov 2026 03:48:17 +0000</pubDate>
+      <category>Service status</category>
+      <description>GitHub's own record: GitHub Actions degraded, with 5% of workflow runs failing to start within 5 minutes and 2% failing with an infrastructure error, after a Redis node became unresponsive. GitHub Status.</description>
+    </item>
+    <item>
+      <title>From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</title>
+      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
+      <pubDate>Tue, 24 Nov 2026 13:07:53 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.</description>
+    </item>
+    <item>
+      <title>Finding faster quantum algorithms with agents and formal verification</title>
+      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+      <pubDate>Mon, 23 Nov 2026 16:59:40 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Google DeepMind — using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.</description>
+    </item>
+    <item>
+      <title>Elevated Errors in HCP Terraform</title>
+      <link>https://status.hashicorp.com/incidents/01M7WVH5PK724JXZEKMBR40P40</link>
+      <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M7WVH5PK724JXZEKMBR40P40</guid>
+      <pubDate>Fri, 20 Nov 2026 20:34:55 +0000</pubDate>
+      <category>Service status</category>
+      <description>HashiCorp's own record: “Our Engineering team has resolved the issue with increased errors in the HCP Terraform UI and API.” HashiCorp Services status.</description>
+    </item>
+    <item>
+      <title>Introducing Gemini 4 Neon</title>
+      <link>https://deepmind.google/blog/introducing-gemini-4-neon/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-4-neon/</guid>
+      <pubDate>Wed, 18 Nov 2026 21:35:43 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — introducing Gemini 4 Neon.</description>
+    </item>
+    <item>
+      <title>Introducing Gemini 4 Live &amp; Gemini 4 Live Translate</title>
+      <link>https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/</guid>
+      <pubDate>Wed, 18 Nov 2026 21:35:43 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — introducing Gemini 4 Live &amp; Gemini 4 Live Translate.</description>
+    </item>
+    <item>
+      <title>Genie 4 is now available</title>
+      <link>https://deepmind.google/blog/genie-4-is-now-available/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/genie-4-is-now-available/</guid>
+      <pubDate>Wed, 18 Nov 2026 18:13:42 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Google DeepMind — Genie 4 is now available.</description>
+    </item>
+    <item>
+      <title>HCP Terraform - Elevated error rates and latency</title>
+      <link>https://status.hashicorp.com/incidents/01M7QPTFKHQBM6C882TG3AHG4C</link>
+      <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M7QPTFKHQBM6C882TG3AHG4C</guid>
+      <pubDate>Wed, 18 Nov 2026 17:39:23 +0000</pubDate>
+      <category>Service status</category>
+      <description>HashiCorp's own record: “Our Engineering team has resolved the issue with increased errors and latency in HCP Terraform.” HashiCorp Services status.</description>
+    </item>
+    <item>
+      <title>HYOK, Private VCS, and Private Run Tasks returning 403 errors</title>
+      <link>https://status.hashicorp.com/incidents/01M7C1A98RQS3K3096WX80FFT1</link>
+      <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M7C1A98RQS3K3096WX80FFT1</guid>
+      <pubDate>Sat, 14 Nov 2026 04:33:39 +0000</pubDate>
+      <category>Service status</category>
+      <description>HashiCorp's own record: the fix for HCP Terraform 403 errors “is now permanently rolled out” after a legacy deployment process rolled back the previous fix. HashiCorp Services status.</description>
+    </item>
+  </channel>
+</rss>
