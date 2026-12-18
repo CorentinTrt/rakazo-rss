@@ -6,8 +6,24 @@
     <description>AI lab and newsletter headlines, plus the official service status notices for GitHub and HCP Terraform.</description>
     <language>en-us</language>
     <atom:link href="https://corentintrt.github.io/rakazo-rss/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 13:56:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:21:29 +0000</lastBuildDate>
     <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>Global post-election report</title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Incident with GitHub Services</title>
+      <link>https://www.githubstatus.com/incidents/0vblkkm11jp4</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/0vblkkm11jp4</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Service status</category>
+      <description>Resolved - On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on… GitHub Status.</description>
+    </item>
     <item>
       <title>PerfectTed is making AI everyone’s advantage</title>
       <link>https://openai.com/business/customer-stories/perfectted</link>
@@ -15,6 +31,14 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>Labs &amp; products</category>
       <description>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Introducing Claude Conjectures</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Anthropic News.</description>
     </item>
     <item>
       <title>Disruption with some GitHub services due to Docker outage</title>
@@ -126,7 +150,7 @@
       <guid isPermaLink="true">https://status.hashicorp.com/incidents/01M9W3KK98B4ENHPNQQ8FFCM7A</guid>
       <pubDate>Tue, 15 Dec 2026 05:43:50 +0000</pubDate>
       <category>Service status</category>
-      <description>Status: Monitoring We have fully restored service of HCP Terraform and customers can resume operations. Required Customer Actions: To support a controlled resumption of operations following the service suspension, we have turned off auto-apply on… HashiCorp Services status.</description>
+      <description>Status: Monitoring Our investigation into HCP Terraform customer data access is now complete. We have found no evidence that customer data within the HCP Terraform platform was accessed through a compromise of the platform or its cryptographic… HashiCorp Services status.</description>
     </item>
     <item>
       <title>HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS)</title>
@@ -185,20 +209,20 @@
       <description>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement. OpenAI News.</description>
     </item>
     <item>
-      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
-      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Labs &amp; products</category>
-      <description>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production. OpenAI News.</description>
-    </item>
-    <item>
       <title>How teams across MIXI build software with Codex</title>
       <link>https://openai.com/business/customer-stories/mixi-codex</link>
       <guid isPermaLink="true">https://openai.com/business/customer-stories/mixi-codex</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Labs &amp; products</category>
       <description>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week. OpenAI News.</description>
+    </item>
+    <item>
+      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Labs &amp; products</category>
+      <description>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production. OpenAI News.</description>
     </item>
     <item>
       <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
@@ -383,30 +407,6 @@
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
       <category>Labs &amp; products</category>
       <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak. OpenAI News.</description>
-    </item>
-    <item>
-      <title>Millennium expands access to OpenAI models and expertise</title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-      <category>Labs &amp; products</category>
-      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams. OpenAI News.</description>
-    </item>
-    <item>
-      <title>Disruption with GitHub Actions</title>
-      <link>https://www.githubstatus.com/incidents/53t083fsgv4t</link>
-      <guid isPermaLink="true">https://www.githubstatus.com/incidents/53t083fsgv4t</guid>
-      <pubDate>Mon, 07 Dec 2026 20:09:21 +0000</pubDate>
-      <category>Service status</category>
-      <description>Resolved - On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. GitHub Status.</description>
-    </item>
-    <item>
-      <title>Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI</title>
-      <link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link>
-      <guid isPermaLink="true">https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</guid>
-      <pubDate>Mon, 07 Dec 2026 14:02:45 +0000</pubDate>
-      <category>Newsletters</category>
-      <description>Import AI — weekly newsletter: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI.</description>
     </item>
   </channel>
 </rss>
