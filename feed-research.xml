@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rakazo — Research &amp; safety</title>
+    <link>https://corentintrt.github.io/rakazo-rss/</link>
+    <description>Research, safety and policy items from OpenAI, Anthropic, Google DeepMind and Meta AI.</description>
+    <language>en-us</language>
+    <atom:link href="https://corentintrt.github.io/rakazo-rss/feed-research.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 18 Dec 2026 00:51:00 +0000</lastBuildDate>
+    <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought. OpenAI News.</description>
+    </item>
+    <item>
+      <title>How Gemini 4 is helping scientists accelerate their research</title>
+      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:30 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action. Anthropic News.</description>
+    </item>
+    <item>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Easing power grid congestion. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>AlphaFold Kinome: Mapping the internal wiring of the cell. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Anthropic News.</description>
+    </item>
+    <item>
+      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Scaling a coordinated response to critical vulnerabilities</title>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum… Anthropic News.</description>
+    </item>
+    <item>
+      <title>Measuring model capabilities for pacing the frontier</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Anthropic News.</description>
+    </item>
+    <item>
+      <title>How we measure alignment</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. OpenAI News.</description>
+    </item>
+    <item>
+      <title>The demand for frontier intelligence</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Joint statement on transition to post-quantum cryptography Anthropic News.</description>
+    </item>
+    <item>
+      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
+      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Accurate scientific data curation and citation verification with Google Antigravity</title>
+      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Accurate scientific data curation and citation verification with Google Antigravity. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</title>
+      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
+      <pubDate>Tue, 24 Nov 2026 13:07:53 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
+      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
+      <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
+      <pubDate>Tue, 24 Nov 2026 13:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets. OpenAI News.</description>
+    </item>
+    <item>
+      <title>Finding faster quantum algorithms with agents and formal verification</title>
+      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+      <pubDate>Mon, 23 Nov 2026 16:59:40 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Finding faster quantum algorithms with agents and formal verification. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>AlphaGenome 2: Deciphering how cells read DNA to better understand disease</title>
+      <link>https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/</guid>
+      <pubDate>Wed, 11 Nov 2026 15:00:15 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>AlphaGenome 2: Deciphering how cells read DNA to better understand disease. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Gemini 4 Carbon is now available</title>
+      <link>https://deepmind.google/blog/gemini-4-carbon-is-now-available/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/gemini-4-carbon-is-now-available/</guid>
+      <pubDate>Tue, 10 Nov 2026 16:03:47 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Introducing AlphaProof Code: a breakthrough in verifying complex software at depth</title>
+      <link>https://deepmind.google/blog/introducing-alphaproof-code/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-alphaproof-code/</guid>
+      <pubDate>Tue, 10 Nov 2026 12:02:28 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Introducing AlphaProof Code: a breakthrough in verifying complex software at depth. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Opening the datasets behind our AI weather models</title>
+      <link>https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/</guid>
+      <pubDate>Tue, 10 Nov 2026 11:13:04 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Opening the datasets behind our AI weather models. Google DeepMind.</description>
+    </item>
+    <item>
+      <title>Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust</title>
+      <link>https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. Anthropic News.</description>
+    </item>
+    <item>
+      <title>An update on independent evaluators</title>
+      <link>https://www.anthropic.com/news/an-update-on-independent-evaluators</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/an-update-on-independent-evaluators</guid>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face. Anthropic News.</description>
+    </item>
+    <item>
+      <title>Strengthening our defenses against distillation attacks</title>
+      <link>https://www.anthropic.com/news/distillation-defenses</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/distillation-defenses</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%. Anthropic News.</description>
+    </item>
+    <item>
+      <title>2026 Usage Policy update</title>
+      <link>https://www.anthropic.com/news/2026-usage-policy-update</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/2026-usage-policy-update</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Research &amp; safety</category>
+      <description>We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made. Anthropic News.</description>
+    </item>
+  </channel>
+</rss>
