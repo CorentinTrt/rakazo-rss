@@ -6,8 +6,70 @@
     <description>AI news from OpenAI, Anthropic, Google DeepMind and Meta AI, the Import AI and The Batch newsletters, and independent AI outlets and analysts.</description>
     <language>en-us</language>
     <atom:link href="https://corentintrt.github.io/rakazo-rss/co-news-ai.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 14:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:02:07 +0000</lastBuildDate>
     <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
+      <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
+      <category>Independent</category>
+      <description>OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. The Verge AI.</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up</title>
+      <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</guid>
+      <pubDate>Sun, 20 Dec 2026 10:30:00 +0000</pubDate>
+      <category>Independent</category>
+      <description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off. Wired AI.</description>
+      <enclosure url="https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Quoting Maciej Cegłowski</title>
+      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+      <category>Independent</category>
+      <description>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was… Simon Willison.</description>
+    </item>
+    <item>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
+      <category>Independent</category>
+      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” TechCrunch AI.</description>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+      <category>Independent</category>
+      <description>Anthropic said, "We expect this approach to be unpopular." TechCrunch AI.</description>
+      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>The year AI got better, and the backlash got worse</title>
+      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Independent</category>
+      <description>The Verge’s Hayden Field on why AI’s biggest year left the industry more powerful and more distrusted than ever. The Verge AI.</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
+      <link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/anthropics-guardrails-against-open</guid>
+      <pubDate>Sat, 19 Dec 2026 14:24:43 +0000</pubDate>
+      <category>Independent</category>
+      <description>Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own. Interconnects.</description>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png" type="image/png" length="0"/>
+    </item>
     <item>
       <title>Of course AI can’t make GTA VI</title>
       <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
@@ -392,69 +454,6 @@
       <category>Independent</category>
       <description>Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the… TechCrunch AI.</description>
       <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>LG announces "AI sidekick" software for its 2027 monitors</title>
-      <link>https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/</link>
-      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/</guid>
-      <pubDate>Thu, 17 Dec 2026 19:18:22 +0000</pubDate>
-      <category>Independent</category>
-      <description>With AIbyME, the new monitors can have an area dedicated to a chatbot. Ars Technica AI.</description>
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</guid>
-      <pubDate>Thu, 17 Dec 2026 18:53:08 +0000</pubDate>
-      <category>Independent</category>
-      <description>Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. The Verge AI.</description>
-      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s</title>
-      <link>https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:42:51 +0000</pubDate>
-      <category>Independent</category>
-      <description>The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that. Wired AI.</description>
-      <enclosure url="https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Mistral takes aim at China’s open AI dominance with 2 new models</title>
-      <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
-      <category>Independent</category>
-      <description>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier. TechCrunch AI.</description>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI</title>
-      <link>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:16:09 +0000</pubDate>
-      <category>Independent</category>
-      <description>The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves. Wired AI.</description>
-      <enclosure url="https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>You can use Claude to dictate text in other apps and websites now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</guid>
-      <pubDate>Thu, 17 Dec 2026 18:12:25 +0000</pubDate>
-      <category>Independent</category>
-      <description>Have Claude do the typing for you. The Verge AI.</description>
-      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&amp;strip=all&amp;crop=0%2C3.4613147178592%2C100%2C93.077370564282&amp;w=1200" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Lovable now lets you vibe-code native iOS and Android apps</title>
-      <link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:09:35 +0000</pubDate>
-      <category>Independent</category>
-      <description>The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores. TechCrunch AI.</description>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
