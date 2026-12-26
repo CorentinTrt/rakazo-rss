@@ -176,7 +176,7 @@
 <li>Each case answers how aligned the checkpoints are, whether the workload’s perimeter limits model egress for containment, and whether the model can be monitored, with evidence from red-teaming, evaluations and other due diligence.</li>
 <li>Cases are reviewed by research and safety leads and by other governance bodies as required, such as the internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board.</li>
 <li>OpenAI shared a redacted safety case for a frontier RL training run on Internal Model 2 (IM2).</li>
-<li>Agent-fleet experiments were paused from September 10 to October 20 after the Navier–Stokes result, then resumed at 64 concurrent agents and raised to 2,048 on October 28 under stricter monitoring.</li>
+<li>Agent-fleet experiments were paused from September 10 to October 20 after the Navier–Stokes result, then resumed at 64 concurrent agents and raised to 2,048 on October 28.</li>
 <li>OpenAI says the requirement slowed research at first; its internal deployment review for GPT‑6.2 Astra took several weeks.</li>
 <li>From September through November, OpenAI documented at least 41 pauses in model output across mainline frontier RL and post-training runs; 33 came from monitoring or other control failures.</li>
 </ul>
@@ -244,7 +244,7 @@
     <item>
       <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
       <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</guid>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in-on-it/</guid>
       <pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
       <category>Independent</category>
       <description>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. TechCrunch AI.</description>
@@ -254,7 +254,7 @@
       <title>Congress Just Took the AI Chip War Against China Into Its Own Hands</title>
       <link>https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/</link>
       <guid isPermaLink="true">https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/</guid>
-      <pubDate>Mon, 21 Dec 2026 21:52:56 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 21:52:38 +0000</pubDate>
       <category>Independent</category>
       <description>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI. Wired AI.</description>
       <enclosure url="https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg" type="image/webp" length="0"/>
@@ -284,7 +284,6 @@
       <pubDate>Mon, 21 Dec 2026 21:08:03 +0000</pubDate>
       <category>Independent</category>
       <description>A Catholic philosopher offers an alternative to Silicon Valley's moral vision. Ars Technica AI.</description>
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg" type="image/jpeg" length="0"/>
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
