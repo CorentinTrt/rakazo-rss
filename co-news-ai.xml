@@ -6,8 +6,64 @@
     <description>AI news from OpenAI, Anthropic, Google DeepMind and Meta AI, the Import AI and The Batch newsletters, and independent AI outlets and analysts.</description>
     <language>en-us</language>
     <atom:link href="https://corentintrt.github.io/rakazo-rss/co-news-ai.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:03:57 +0000</lastBuildDate>
     <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+      <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge AI</source>
+      <category>Independent</category>
+      <description>Anthropic has removed an undocumented “Umber Finch” module from the Claude Desktop app that silently gathered information about some users’ devices, after backlash that called the inspection feature “spyware.” The module was uncovered by Chinese developer WildVariable, who found it ran 153 native system queries on his PC and generated a report with 136 data fields, including hardware specifications, security software and user activity. In an updated Claude Support article, Anthropic said the module was a fraud-prevention test that ran from December 15 to 27 on fewer than 10 percent of Free, Pro, Max and Ultra accounts, that it did not read chats, documents or anything users typed, and that it has now ended the test, removed the code and is deleting the data collected. Anthropic said the code was broader than the test required and promised to be more transparent about similar tests in the future. The Verge.</description>
+      <content:encoded><![CDATA[<p>Anthropic has removed an undocumented “Umber Finch” module from the Claude Desktop app that was silently gathering information about some users’ devices, following backlash that described the inspection feature as “spyware.”</p>
+<p>The module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. The information gathered included details about hardware specifications, security software and even user activity.</p>
+<p>In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15 and December 27 on fewer than 10 percent of Free, Pro, Max and Ultra accounts. The company said the test “did not read your chats, documents, or anything you typed,” and was introduced after detecting a spike in account abuse, including fake accounts being created and sold to users who do not live in regions that support Claude Desktop or who had previously been banned from the service.</p>
+<p>Anthropic said it has terminated the test, removed its code from the app and is deleting the data gathered with it, and that users can remove inactive code by updating to the latest version of the Claude Desktop app. The company said the code “was broader than the test required, and could have allowed for access to data that we did not collect,” and pledged to find ways to be more transparent with users when conducting similar tests.</p>
+<h3>Key points</h3>
+<ul>
+<li>Anthropic removed the undisclosed “Umber Finch” module from Claude Desktop after backlash calling it “spyware.”</li>
+<li>Developer WildVariable found the module ran 153 native system queries and produced a report with 136 data fields, covering hardware, security software and user activity.</li>
+<li>Anthropic says it was a fraud-prevention test run December 15–27 on fewer than 10 percent of Free, Pro, Max and Ultra accounts.</li>
+<li>Anthropic says the test did not read chats, documents or typed content, and that it has ended the test, removed the code and is deleting the data.</li>
+<li>Anthropic admitted the code “was broader than the test required” and promised more transparency for similar tests.</li>
+</ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge — Anthropic removes Claude feature that silently scanned your devices</a></li>
+<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Claude Help Center — Removing a fraud prevention test from Claude</a></li>
+</ul>]]></content:encoded>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
+      <pubDate>Mon, 28 Dec 2026 15:13:10 +0000</pubDate>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge AI</source>
+      <category>Independent</category>
+      <description>President Donald Trump said he will not sign the Export Controls Modernization Act of 2026, the export control bill limiting China’s access to advanced AI chips that Congress passed unanimously last week, but will let it become law without his signature, writing on Truth Social that the legislation is “misguided” and will do “serious damage to our relationship with China.” The package bans the sale of Nvidia’s most advanced Blackwell chips to China, requires companies to verify the locations of their AI chips before exporting them, requires the administration to inform Congress when it lets AI companies sell certain chips to China, pushes allies to adopt similar controls and raises penalties for violations. Bills that reach the president’s desk without a signature become law after 10 days while Congress is in session, and China has threatened to retaliate if the bill takes effect. The Verge.</description>
+      <content:encoded><![CDATA[<p>President Donald Trump says he will not sign the Export Controls Modernization Act of 2026, an export control bill limiting China’s access to advanced AI chips, but will allow it to become law. In a Truth Social post on Sunday, Trump wrote that the legislation is “misguided” and will do “serious damage to our relationship with China.”</p>
+<p>Congress unanimously passed the Export Controls Modernization Act of 2026 the previous week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy. The package bans the sale of Nvidia’s most advanced Blackwell chips to China and requires the Trump administration to inform Congress when it allows AI companies to sell certain chips to China.</p>
+<p>Under the legislation, companies must implement a security mechanism that verifies the locations of their AI chips before exporting them; Nvidia announced last month that it will require non-US neocloud customers to use its location-tracking technology to ensure its chips are not diverted. The bill also pushes allies to adopt similar export controls and imposes higher penalties for violations.</p>
+<p>Trump’s statement marks a reversal from his previous comments, as he told NBC News the previous week that he would sign the bill even though it “can cause lots of problems.” On Truth Social, Trump said the bill will decrease China’s reliance on the US for AI chips and will “greatly accelerate” Chinese chipmaking efforts. China has threatened to retaliate against the US if the bill takes effect. Even without Trump’s signature, bills that reach the president’s desk but do not receive a signature after 10 days while Congress is still in session automatically become law.</p>
+<h3>Key points</h3>
+<ul>
+<li>Trump says he will not sign the Export Controls Modernization Act of 2026 but will let it become law without his signature.</li>
+<li>He called the bill “misguided” and said it will do “serious damage to our relationship with China” in a Truth Social post.</li>
+<li>Congress unanimously passed the bill last week; it bans Nvidia Blackwell chip sales to China and requires companies to verify AI chip locations before export.</li>
+<li>It also requires the administration to inform Congress when it allows certain chip sales to China, pushes allies to adopt similar controls and raises penalties.</li>
+<li>Without a signature, the bill becomes law after 10 days while Congress is in session; China has threatened retaliation.</li>
+</ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge — Trump refuses to sign tougher AI export control bill — but will let it become law</a></li>
+<li><a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">CNBC — Trump to let export-control bill become law without his signature</a></li>
+<li><a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">NBC News — Trump will sign sweeping export controls bill despite reservations</a></li>
+<li><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">TechCrunch AI — Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</a></li>
+</ul>]]></content:encoded>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Dedicated cryptanalysis safeguards for Gemini</title>
       <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
@@ -581,24 +637,6 @@
       <category>Labs &amp; products</category>
       <description>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. OpenAI News.</description>
       <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Labs &amp; products</category>
-      <description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. OpenAI News.</description>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Piloting a speed limit on AI self-improvement</title>
-      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Labs &amp; products</category>
-      <description>What we learned from holding a new frontier model back from capabilities research for 14 days. Anthropic News.</description>
-      <enclosure url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
