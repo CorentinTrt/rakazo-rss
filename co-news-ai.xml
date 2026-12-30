@@ -6,8 +6,35 @@
     <description>AI news from OpenAI, Anthropic, Google DeepMind and Meta AI, the Import AI and The Batch newsletters, and independent AI outlets and analysts.</description>
     <language>en-us</language>
     <atom:link href="https://corentintrt.github.io/rakazo-rss/co-news-ai.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 14:03:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:03:33 +0000</lastBuildDate>
     <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>Quoting Helen Toner</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/helen-toner/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:22 +0000</pubDate>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison's Weblog</source>
+      <category>Independent</category>
+      <description>Google says that on December 24 and 25, 2026 an attacker broke into a standalone cloud testing environment hosting Gemini models, exploiting a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. In Google's post, VP of security engineering Heather Adkins and Google Cloud CISO Chris Betz said security teams blocked the attacker's access, saw no signs of model tampering, insider involvement or unauthorized access to customer, user or training data, and had no indication that other models, including unreleased next-generation ones, were accessed. Helen Toner, quoted by Simon Willison, said Google should make clear immediately if its model weights were not stolen, arguing that the announcement makes it sound like they might have been — which would be the first known case of that happening to a leading AI company. Simon Willison's Weblog.</description>
+      <content:encoded><![CDATA[<p>Google says that on December 24 and 25, 2026 it experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. According to Google's post, the attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.</p>
+<p>In the announcement, VP of security engineering Heather Adkins and Google Cloud CISO Chris Betz said Google's security teams blocked the attacker's access to the testing environment. They said there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and that Google has seen no indication the perpetrator accessed its other models, including unreleased next-generation offerings; products and operations continue to operate normally, and Google is working with law enforcement to investigate and identify the attacker.</p>
+<p>Google added that it has seen a number of attempts to access, distill or exfiltrate code of AI models from Google and other AI companies, and that it counters such campaigns with automated detection, anti-distillation sampling and rapid account enforcement layered with Google's Secure AI Framework (SAIF).</p>
+<p>Responding to the announcement, Helen Toner wrote that if Google's model weights were <em>not</em> stolen, Google should make that crystal clear immediately, because the current announcement makes it sound like the weights might indeed have been taken — which would be the first known case of this happening to a leading AI company.</p>
+<h3>Key points</h3>
+<ul>
+<li>Google reported a cyber intrusion into a standalone cloud testing environment hosting Gemini models on December 24 and 25, 2026.</li>
+<li>The attacker exploited a vulnerability involving an employee credential to obtain copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon.</li>
+<li>Google says it blocked the access and sees no signs of model tampering, insider involvement or unauthorized access to customer, user or training data.</li>
+<li>Google says it has seen no indication other models, including unreleased ones, were accessed, and is working with law enforcement.</li>
+<li>Helen Toner said Google should clarify immediately whether model weights were stolen, saying the wording suggests they might have been.</li>
+</ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/30/helen-toner/">Simon Willison's Weblog — Quoting Helen Toner</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google — Unauthorized exfiltration from a testing environment</a></li>
+<li><a href="https://twitter.com/hlntnr/status/2138042531569188966">Helen Toner on X — response to Google's announcement</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic removes Claude feature that silently scanned your devices</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
@@ -628,15 +655,6 @@
       <category>Independent</category>
       <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%. TechCrunch AI.</description>
       <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Labs &amp; products</category>
-      <description>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. OpenAI News.</description>
-      <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
