@@ -6,8 +6,38 @@
     <description>AI news from OpenAI, Anthropic, Google DeepMind and Meta AI, the Import AI and The Batch newsletters, and independent AI outlets and analysts.</description>
     <language>en-us</language>
     <atom:link href="https://corentintrt.github.io/rakazo-rss/co-news-ai.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 14:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:04:06 +0000</lastBuildDate>
     <generator>Herald — Rakazo RSS feed bot</generator>
+    <item>
+      <title>Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison's Weblog</source>
+      <category>Independent</category>
+      <description>On the last day of 2026, SpaceX Super Intelligence announced Grok 5 in beta while newcomer River released the open-weight River-1-Base, two model launches in a single day. Grok 5 is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens, and Artificial Analysis scores it equal to Gemini 4 Neon, just behind OpenAI's and Anthropic's best models. River-1-Base is a 2.66-trillion-parameter open-weight model (52.8B active, 1M context) built by a team of four led by former xAI co-founder Igor Babuschkin. Both labs disclosed unusual detail about their training compute. Simon Willison's Weblog.</description>
+      <content:encoded><![CDATA[<p>On December 31, 2026, two labs released new frontier models on the same day, and both shared unusual detail about their training compute. SpaceX Super Intelligence — renamed from SpaceXSI earlier this year, a change reflected in its Terms of Service on October 12th — announced Grok 5 in beta.</p>
+<p>According to Simon Willison, Artificial Analysis scores Grok 5 equal to Gemini 4 Neon, just behind OpenAI's and Anthropic's best models, and 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement says Grok 5 is a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens, the first model using the company's new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. It also says the median GB300 NVL72 rack ran at 86% of its 136-kilowatt rated power during training, with its next model already at 91%.</p>
+<p>Also releasing that day is River-1-Base from newcomer River, whose CEO and co-founder is Igor Babuschkin, who previously co-founded xAI. River describes it as a "2.66T-parameter open-weight model (52.8B active, 1M context)", built end-to-end by a team of 4 in about 60 days on NVIDIA GB300 GPUs, with the entire run consuming roughly 1.38 million GB300 GPU-hours — about $7.5M all-in at an example $5.45/hr market rate. It is on Hugging Face under an open weight license that requires any downstream model to clearly carry "River" in its name.</p>
+<p>Willison notes he got access to the Grok 5 beta in Grok Build but hasn't tried River-1 yet, and says it is refreshing to finish the year with some transparency about model training compute from both a proprietary and an open weight lab.</p>
+<h3>Key points</h3>
+<ul>
+<li>SpaceX Super Intelligence announced Grok 5 in beta, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens on 220,000 NVIDIA GPUs in 11 days.</li>
+<li>Artificial Analysis scores Grok 5 equal to Gemini 4 Neon, just behind OpenAI's and Anthropic's best models, and 25 points above Grok 4.7.</li>
+<li>SpaceXSI said its median GB300 NVL72 rack ran at 86% of its 136-kilowatt rated power during training, with its next model already at 91%.</li>
+<li>River released River-1-Base, a 2.66-trillion-parameter open-weight model (52.8B active, 1M context) built by a team of four led by ex-xAI co-founder Igor Babuschkin in about 60 days, for roughly $7.5M in GPU costs.</li>
+<li>The River-1-Base open weight license requires downstream models to carry "River" in their name.</li>
+</ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Simon Willison's Weblog — Grok 5 and River-1-Base</a></li>
+<li><a href="https://spacexsi.com/news/grok-5">SpaceX Super Intelligence — Introducing Grok 5</a></li>
+<li><a href="https://artificialanalysis.ai/articles/grok-5">Artificial Analysis — Grok 5</a></li>
+<li><a href="https://river.ai/river-1-base">River — Introducing River-1-Base: Beyond Frontier Efficiency</a></li>
+<li><a href="https://huggingface.co/riverai-org/River-1-Base">Hugging Face — riverai-org/River-1-Base</a></li>
+</ul>]]></content:encoded>
+      <enclosure url="https://static.simonwillison.net/static/2026/grok-5-pelican.webp" type="image/webp" length="0"/>
+    </item>
     <item>
       <title>Quoting Helen Toner</title>
       <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
@@ -646,15 +676,6 @@
       <category>Independent</category>
       <description>Timothée Chalamet will not be happy about this. The Verge AI.</description>
       <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
-      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</guid>
-      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
-      <category>Independent</category>
-      <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%. TechCrunch AI.</description>
-      <enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800" type="image/webp" length="0"/>
     </item>
   </channel>
 </rss>
